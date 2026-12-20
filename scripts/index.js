@@ -6,8 +6,10 @@ document.getElementById("loginForm").addEventListener("submit", function (e) {
 });
 
 function validateForm() {
-  var username = document.getElementById("username").value;
-  var password = document.getElementById("password").value;
+var inputs = document.querySelectorAll("#loginForm input");
+var username = inputs[0].value.trim();
+var password = inputs[1].value.trim();
+
 
   //validasi username dan password, username dan password bisa diganti sesuai keinginan
   if (username === "Sena" && password === "Sena") {
